@@ -1,8 +1,10 @@
-#LBPH Face Recognition – “Every AI is not ML”
-This was done and developed following benax.rw guidance.
+LBPH Face Recognition – “Every AI is not ML”
 
-This was the usecase-pipeline followed:
-1️⃣ Create Dataset – Detect, crop, and save face images
-2️⃣ Review Dataset – Delete poor or blurred images
-3️⃣ Train Model – Learn local texture patterns with LBPH
-4️⃣ Recognize Faces – Predict names from live webcam input
+Developed with guidance from benax.rw, this project demonstrates a practical pipeline for facial recognition using the Local Binary Patterns Histogram (LBPH) algorithm.
+
+Use-Case Pipeline
+
+1️⃣ Create Dataset – Detect faces, crop them, and save the images.
+2️⃣ Review Dataset – Remove unclear, blurry, or duplicate images.
+3️⃣ Train Model – Use LBPH to learn unique facial texture patterns.
+4️⃣ Recognize Faces – Identify individuals in real time through a live webcam feed.
